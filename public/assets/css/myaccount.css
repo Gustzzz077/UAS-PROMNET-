@@ -1,0 +1,101 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* Wrapper Utama agar Layout Terbagi Dua */
+.account-container {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+/* Sidebar Styling */
+.sidebar-box {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    width: 100%; /* Mengikuti kolom col-md-3 */
+    display: flex;
+    flex-direction: column; /* MEMASTIKAN MENU KE BAWAH */
+}
+
+.sidebar-box a {
+    text-decoration: none;
+    color: #555;
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: block;
+}
+
+.sidebar-box a:hover {
+    background-color: #fff5f0;
+    color: #ff9800;
+}
+
+.sidebar-box a.active {
+    background-color: #ff9800 !important;
+    color: white !important;
+    box-shadow: 0 4px 10px rgba(255, 87, 34, 0.2);
+}
+
+/* Konten Box Putih */
+.content-box {
+    background: #fff;
+    border-radius: 15px;
+    padding: 35px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    border: none;
+}
+
+/* Foto Profil / Inisial */
+.profile-avatar {
+    width: 85px;
+    height: 85px;
+    background-color: #eee;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #555;
+    border: 3px solid #ff9800;
+    overflow: hidden;
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Tombol Edit Profil */
+.btn-electro {
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-electro:hover {
+    background-color: #ff9800;
+    box-shadow: 0 4px 12px rgba(230, 74, 25, 0.3);
+}
+
+.label-text {
+    color: #888;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}

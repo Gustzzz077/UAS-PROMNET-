@@ -1,0 +1,76 @@
+/* Custom Style Electro Account */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container Box Putih */
+.box-custom {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: none;
+}
+
+/* Sidebar Styling */
+.menu-sidebar {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-sidebar a {
+    text-decoration: none;
+    color: #555;
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.menu-sidebar a:hover {
+    background-color: #fff5f0;
+    color: #ff9800;
+}
+
+.menu-sidebar a.active {
+    background-color: #ff9800 !important;
+    color: white !important;
+    box-shadow: 0 4px 10px rgba(255, 87, 34, 0.3);
+}
+
+/* Profil Foto */
+.profile-avatar {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ff9800;
+}
+
+/* Tombol Oranye */
+.btn-electro {
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-electro:hover {
+    background-color: #ff9800;
+    color: white;
+}
+
+/* Header Settings */
+.settings-header {
+    background: #ff9800;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 15px 15px 0 0;
+    font-weight: bold;
+    font-size: 1.1rem;
+}

@@ -1,0 +1,57 @@
+
+    /* Mengubah background seluruh halaman menjadi kuning/oranye khas Electro */
+    body {
+        background-color: #ffb900; /* Warna kuning oranye utama */
+        font-family: 'Poppins', sans-serif;
+    }
+
+    /* Membuat kontainer utama tetap berwarna putih agar kontras dan bersih */
+    .container-checkout {
+        background-color: #ffffff;
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    /* Styling tambahan untuk elemen input agar tetap rapi */
+    .form-control {
+        background-color: #f8f9fa;
+        border: 1px solid #ced4da;
+    }
+
+    .form-control:focus {
+        border-color: #ff8c00;
+        box-shadow: 0 0 0 0.2rem rgba(255, 140, 0, 0.25);
+    }
+
+    /* Tombol Utama (Oranye Electro) */
+    .btn-primary-electro {
+        background-color: #fb8c00; /* Oranye khas Electro */
+        color: white;
+        border: none;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    .btn-primary-electro:hover {
+        background-color: #e67e00;
+        box-shadow: 0 4px 15px rgba(251, 140, 0, 0.4);
+    }
+
+    /* Tombol Info Enkripsi (Kuning Cerah) */
+    .btn-warning-electro {
+        background-color: #ffc107; /* Kuning terang */
+        color: #333;
+        border: none;
+        border-radius: 8px;
+        font-size: 0.85rem;
+        cursor: default; /* Karena ini hanya info, kursornya biasa saja */
+        font-weight: 500;
+    }
+
+    /* Agar icon kunci/perisai sedikit bergerak */
+    .btn-warning-electro i {
+        color: #856404;
+    }
